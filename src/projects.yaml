@@ -122,6 +122,17 @@
     I use Gitea to host my private repositories, but from time to time,
     I need to sync many private repositories to GitHub. This tool helps to ease the workflow.
 
+- name: dotfiles
+  url: https://github.com/harryzcy/dotfiles
+  start_year: 2022
+  created_at: '2022-04-04'
+  status: Ongoing
+  lang: Shell
+  lang_class: sh
+  description: >-
+    dotfiles is my collection of configuration files for macOS, Linux and GitHub Codespaces.
+    It also ships `dot`, a command line entry point for utility scripts.
+
 - name: Mailbox
   url: https://github.com/harryzcy/mailbox
   start_year: 2022
