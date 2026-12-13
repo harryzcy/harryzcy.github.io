@@ -36,6 +36,10 @@ export default {
         'lang-docker': {
           light: '#384d54',
           dark: '#85bcce'
+        },
+        'lang-sh': {
+          light: '#89e051',
+          dark: '#89e051'
         }
       }
     }
@@ -43,7 +47,7 @@ export default {
   plugins: [],
   safelist: [
     {
-      pattern: /text-lang-(js|ts|go|rs|java|py|c|docker)-light/
+      pattern: /text-lang-(js|ts|go|rs|java|py|c|docker|sh)-light/
     },
     'dark:text-lang-js-dark',
     'dark:text-lang-ts-dark',
@@ -52,6 +56,7 @@ export default {
     'dark:text-lang-java-dark',
     'dark:text-lang-py-dark',
     'dark:text-lang-c-dark',
-    'dark:text-lang-docker-dark'
+    'dark:text-lang-docker-dark',
+    'dark:text-lang-sh-dark'
   ]
 } as Config
