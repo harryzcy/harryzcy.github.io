@@ -28,6 +28,7 @@ jobs:
 
       - name: Install and Build 🔧
         id: build
+        shell: bash
         run: |
           npm install
 
