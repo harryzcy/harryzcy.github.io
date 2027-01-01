@@ -55,5 +55,8 @@
     "@tailwindcss/postcss": "4.3.5",
     "tailwindcss": "4.3.5",
     "vue": "3.5.48"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
   }
 }
