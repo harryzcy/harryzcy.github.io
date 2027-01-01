@@ -29,6 +29,8 @@ jobs:
       - name: Install and Build 🔧
         id: build
         run: |
+          set -o pipefail
+
           npm install
 
           {
